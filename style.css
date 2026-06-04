@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+*
+{
+    font-family: 'Poppins', sans-serif;
+    box-sizing: border-box;
+    padding: 0%;
+    margin: 0%;
+}
+section{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(45deg, rgb(105, 210, 255),rgb(0, 82, 205));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.login{
+    width: 350px;
+    height: 360px;
+    background-color: white;
+    border-radius: 20px;
+    box-shadow: 0px 0px 10px;
+    padding-left: 30px;
+    padding-top: 20px;
+}
+.login h2{
+    font-size: 35px;
+    display: block;
+    padding-left: 20px;
+    animation: change 2s alternate infinite;
+}
+@keyframes change {
+    from{
+        color: black;
+    }
+    to{
+        color:  rgb(0, 140, 255);
+    }
+    
+}
+.login h2::before{
+    content: '';
+    display: block;
+    position: absolute;
+    background-color: rgb(0, 110, 255);
+    height: 37px;
+    width: 6px;
+    border-radius: 50px;
+    left: 600px;
+    top: 224px;
+
+    
+}
+.input-log{
+    padding-top: 30px;
+}
+.input-log .input-box{
+    margin-top: 20px;
+    padding-left: 10px;
+}
+.input-log .input-box input{
+    width: 270px;
+    height: 43px;
+    outline: none;
+    padding-left: 29px;
+    border: 1px solid black;
+    border-radius: 2px;
+    transition: .4s ease;
+    position: relative;
+}
+.input-log .input-box i{
+    position: absolute;
+    right: 874px;
+    margin-top: 10px;
+    transition: .4s ease;
+}
+.input-log .input-box span{
+    overflow: hidden;
+    display: inline-block;
+    pointer-events: none;
+    position: relative;
+    top: -35px ;
+    left: 30px;
+    color: rgba(0, 0, 0, 0.753);
+    transition: .4s ease;
+}
+.log_btn{
+    margin-left: 20px;
+    width: 100px;
+    height: 40px;
+    background-color: rgb(0, 179, 255) ;
+    color: white;
+    letter-spacing: 1px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: .4s ease;
+}
+.log_btn:hover{
+    background-color: rgb(0, 102, 255) ;
+    transform: scale(1.05);
+}
+.input-log .input-box input:focus ~ i, .input-log .input-box input:valid ~ i{
+    color: rgb(0, 140, 255) ;
+}
+.input-log .input-box input:focus, .input-log .input-box input:valid{
+    border: 1px solid  rgb(0, 140, 255);
+}
+.input-log .input-box input:focus ~ span, .input-log .input-box input:valid ~ span{
+    color: rgb(0, 140, 255) ;
+    font-size: 14px;
+    background-color: white;
+    transform: translateX(-3px) translateY(-18px);
+}
